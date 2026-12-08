@@ -276,8 +276,8 @@
  "https://github.com/Bionic-forest/dsh-memory_rollout": {
   "stars": 2,
   "createdAt": "2026-08-27",
-  "etag": "W/\"7dd69d56209600b0de47a52faabb0cc82efd135e7e1e021fe1fbc7df3c5f44b3\"",
-  "checkedAt": "2026-12-01"
+  "etag": "W/\"c0092cf8457faa6eb992ce465e0478f33553c6034acf40e2e4d9e5b114900743\"",
+  "checkedAt": "2026-12-08"
  },
  "https://github.com/bobcat848/dsh-calculator": {
   "stars": 4,
@@ -566,8 +566,8 @@
  "https://github.com/dsh-external/dsh-feishu-notify": {
   "stars": 1,
   "createdAt": "2026-08-07",
-  "etag": "W/\"5f59a7494a215324746ca602281f942c6b98cb325266a3e2d907f2e84f458320\"",
-  "checkedAt": "2026-12-01"
+  "etag": "W/\"d9337a65ac6b569f61a2b74de393376bf90a9ae5182c5f5de5d110c98cb403b8\"",
+  "checkedAt": "2026-12-08"
  },
  "https://github.com/dsh-external/dsh-office": {
   "stars": null,
@@ -874,8 +874,8 @@
  "https://github.com/huchunlinnk/deepseek-desk-rsi": {
   "stars": 6,
   "createdAt": "2026-08-18",
-  "etag": "W/\"a2765a171d0705fb365ddc4f47f6c54e1c65944a0236ae5515e67eadb7f3b646\"",
-  "checkedAt": "2026-12-01"
+  "etag": "W/\"39aecfab368231bf6a56022b6f27376d0e4a37a322b0c3e90b82e0589fe57e34\"",
+  "checkedAt": "2026-12-08"
  },
  "https://github.com/huey1in/trio": {
   "stars": 20,
@@ -1244,8 +1244,8 @@
  "https://github.com/Juryorca/dsh-custom-theme-import": {
   "stars": 1,
   "createdAt": "2026-08-16",
-  "etag": "W/\"81e6067d8e71caa9281b666da7863421d27be9c2ef653044a4c65b7019a4839c\"",
-  "checkedAt": "2026-12-01"
+  "etag": "W/\"4e74df4b4e318ca7050144c8db47e9c25eebe076c49f2d3adceeb08a68082d0a\"",
+  "checkedAt": "2026-12-08"
  },
  "https://github.com/JxaMe/dsh-condense": {
   "stars": 0,
@@ -1268,8 +1268,8 @@
  "https://github.com/KongFangXun/sofagent": {
   "stars": 56,
   "createdAt": "2026-06-18",
-  "etag": "W/\"6c3980f869b15d8d73f465c2ae32516e19c8af8e7d865de23548b9959092eff4\"",
-  "checkedAt": "2026-12-01"
+  "etag": "W/\"3995962bded6adb042f5b450d77ab16dff7599884f636b3914cdd9129aeebd80\"",
+  "checkedAt": "2026-12-08"
  },
  "https://github.com/kunjinkao-os/dsh-mobile-gui-agent": {
   "stars": 14,
@@ -1318,10 +1318,10 @@
   "checkedAt": "2026-12-07"
  },
  "https://github.com/Laplace-bit/dsh-pianist": {
-  "stars": 1,
+  "stars": 2,
   "createdAt": "2026-08-17",
-  "etag": "W/\"befbfe5d9782e39bfda06bf31526f8b8a63748a631c3daeb010a4b8268607118\"",
-  "checkedAt": "2026-12-01"
+  "etag": "W/\"cb81f0ad07ea664c5476ba8f7ebcd80a370fcac5c24a768b18d17754a49e1baf\"",
+  "checkedAt": "2026-12-08"
  },
  "https://github.com/Laplace-bit/dsh-smooth-stream": {
   "stars": 106,
@@ -1330,10 +1330,10 @@
   "checkedAt": "2026-12-07"
  },
  "https://github.com/lcestou/dsh-oh-my-claude": {
-  "stars": 55,
+  "stars": 59,
   "createdAt": "2026-09-11",
-  "etag": "W/\"e7f7074ca8646f0ea9a9d0f414d0793ef261a6963b1875c73bd8236c0f7ed85f\"",
-  "checkedAt": "2026-12-01"
+  "etag": "W/\"5fcc6820882fc3bd06e552f3342769ab9df74d3fd31705fb7c884e96a0031792\"",
+  "checkedAt": "2026-12-08"
  },
  "https://github.com/lcthe/dsh-hermes-memory": {
   "stars": 1,
@@ -1374,8 +1374,8 @@
  "https://github.com/Letter2025/dsh-task-worktree": {
   "stars": 2,
   "createdAt": "2026-08-18",
-  "etag": "W/\"b9e820fd5b4a06b55a0bb60d2489efd108a06c613122507affae27fe19971f17\"",
-  "checkedAt": "2026-12-01"
+  "etag": "W/\"35adf32cbc2f07c81a63e40c7f38140caa7c1ab9f5ebd1ebcc14777d2d08d234\"",
+  "checkedAt": "2026-12-08"
  },
  "https://github.com/lffrom0303/dsh-window98-theme": {
   "stars": 0,
@@ -1534,10 +1534,10 @@
   "checkedAt": "2026-12-07"
  },
  "https://github.com/maddogfinance/dsh-trading": {
-  "stars": 44,
+  "stars": 45,
   "createdAt": "2026-08-17",
-  "etag": "W/\"08259822d1fa71b40ca8e756120aa731317cf99cb7d107fa28342ff8e4f6856d\"",
-  "checkedAt": "2026-12-01"
+  "etag": "W/\"e20bf89d11a87bb25ede7264f7f3bc75a7b188e225eafa0cb5f8fe99fafcaeb1\"",
+  "checkedAt": "2026-12-08"
  },
  "https://github.com/MAXeaglet/dsh-bash-terminal": {
   "stars": 24,
@@ -2212,8 +2212,8 @@
  "https://github.com/PGZXB/dsh-feishu": {
   "stars": 38,
   "createdAt": "2026-08-14",
-  "etag": "W/\"5daa185c1f047fb2793898061f301c3469975c51bcbe2c68b55b1d71488fea4c\"",
-  "checkedAt": "2026-12-01"
+  "etag": "W/\"9d7243f953192b5550ecc34d877aceec61ff5fcb7367a949711c0358824dfa22\"",
+  "checkedAt": "2026-12-08"
  },
  "https://github.com/Phant0Meow/dsh-memory-meow": {
   "stars": 420,
@@ -2240,10 +2240,10 @@
   "checkedAt": "2026-12-07"
  },
  "https://github.com/PolinniZhong/dsh-omi-voice": {
-  "stars": 75,
+  "stars": 76,
   "createdAt": "2026-08-18",
-  "etag": "W/\"a56603de3548c2859c0c0d508c9ce1a476bfa1a7e259c5e386990e614b12ada1\"",
-  "checkedAt": "2026-12-01"
+  "etag": "W/\"f28f01c7c446b0520faacdd630b06dff9831dfdd13191fe30cfbf754e8209962\"",
+  "checkedAt": "2026-12-08"
  },
  "https://github.com/qwert702/dsh-auto-translate": {
   "stars": 5,
@@ -2678,8 +2678,8 @@
  "https://github.com/weibaohui/dsh-smart-title": {
   "stars": 10,
   "createdAt": "2026-09-08",
-  "etag": "W/\"d86f855c1556b0046037aac81b4066a198fa92e53ee30f10e501427853065882\"",
-  "checkedAt": "2026-12-01"
+  "etag": "W/\"1d05b75888f46341002995dcee59dea078d22c7dd0da501e031714404eb90eb9\"",
+  "checkedAt": "2026-12-08"
  },
  "https://github.com/weibaohui/dsh-sync": {
   "stars": 21,
@@ -2818,8 +2818,8 @@
  "https://github.com/xiejianjun000/eco-dsh-plugins": {
   "stars": 0,
   "createdAt": "2026-08-18",
-  "etag": "W/\"5c4046b6ed36d2cd4c36fb7b028adf86a9dbe2bda7bec064cd2a5e819a373651\"",
-  "checkedAt": "2026-12-01"
+  "etag": "W/\"30bf73644921487a42e1f78335d27ac0e9e8bc8481309554456e2d6e6e94a5f4\"",
+  "checkedAt": "2026-12-08"
  },
  "https://github.com/xingyingyuzhui/dsh-updater-ui": {
   "stars": 5,
@@ -2840,10 +2840,10 @@
   "checkedAt": "2026-12-07"
  },
  "https://github.com/yanglaofish/dsh-skill-manager": {
-  "stars": 4,
+  "stars": 5,
   "createdAt": "2026-08-18",
-  "etag": "W/\"f0f7f4c362ad6e102f30abcbb3c50df702c61017504494f59ac3cc33c3d6d2e0\"",
-  "checkedAt": "2026-12-01"
+  "etag": "W/\"72ad62e8f321f5a4481bdc690cffe00004a5581df455d680a581fdd5228398f6\"",
+  "checkedAt": "2026-12-08"
  },
  "https://github.com/yangyunsong023/dsh-sxs-anti-bot-http": {
   "stars": 2,
@@ -2866,8 +2866,8 @@
  "https://github.com/YEYEYEYESHIFU/dsh-session-hotkeys": {
   "stars": 3,
   "createdAt": "2026-08-15",
-  "etag": "W/\"5f81688cd46fa6282da7933e376bbd1a96c2cf9de259af9173b4022876273a33\"",
-  "checkedAt": "2026-12-01"
+  "etag": "W/\"8a62554d44020e8d617a486fe6c86a9f805e3139063b43799f0b2f7413ce8107\"",
+  "checkedAt": "2026-12-08"
  },
  "https://github.com/YEYEYEYESHIFU/dsh-split-screen": {
   "stars": 2,
