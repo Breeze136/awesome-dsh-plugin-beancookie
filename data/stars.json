@@ -378,8 +378,8 @@
  "https://github.com/busabase/busabase-dsh-plugin": {
   "stars": 11,
   "createdAt": "2026-09-02",
-  "etag": "W/\"1fd913368f3b36d73add1ce11b8f11c29acd7bd6755825754ccfd6fbf18acd15\"",
-  "checkedAt": "2026-12-12"
+  "etag": "W/\"873bffac2eb0828410ec395b3cfcc4d03ae734288b5e53312c059aa5e2f9ea65\"",
+  "checkedAt": "2026-12-19"
  },
  "https://github.com/Buyi-wsgzg/dsh-sidechain": {
   "stars": 15,
@@ -450,14 +450,14 @@
  "https://github.com/chenzhi-clude/dsh-hooks-pack": {
   "stars": 0,
   "createdAt": "2026-08-21",
-  "etag": "W/\"4465dcb9e4622ec03fe3689051ad996eca2642e7bd6619256fb08afaa007e8c7\"",
-  "checkedAt": "2026-12-12"
+  "etag": "W/\"667cbcd2eabbaab30fe5659ccd1c61bb531d7d89783d20c540d32f547b9dc51c\"",
+  "checkedAt": "2026-12-19"
  },
  "https://github.com/chenzhi-clude/dsh-plugin-market": {
   "stars": 0,
   "createdAt": "2026-08-21",
-  "etag": "W/\"b44babdcf5e578157fa8a3bfc879dbaaf3db934674166827d1d283a97d911b15\"",
-  "checkedAt": "2026-12-12"
+  "etag": "W/\"7e03e0f18c79278a0490d51aafa52b5c2ef96bbcd6e63506ef1f6eb8b121a7b1\"",
+  "checkedAt": "2026-12-19"
  },
  "https://github.com/Chinesezjc/dsh-interconnect": {
   "stars": 44,
@@ -670,8 +670,8 @@
  "https://github.com/extracurricular-ai/dsh-filesnap": {
   "stars": 48,
   "createdAt": "2026-08-27",
-  "etag": "W/\"b1a871c45e2229e7063622ab569e708f7d4a19eff6f875377f479327d82c24e2\"",
-  "checkedAt": "2026-12-12"
+  "etag": "W/\"e48884d10db3a8f6e72ed8e9b498b702e5209cfcf9da179895daabca27c06eff\"",
+  "checkedAt": "2026-12-19"
  },
  "https://github.com/fakechris/dsh-harness-ops": {
   "stars": 16,
@@ -898,8 +898,8 @@
  "https://github.com/hutao562/dsh-remote-dsh": {
   "stars": 2,
   "createdAt": "2026-09-10",
-  "etag": "W/\"543840206a59b70bf936c0d2014c9265e3a6c3d86c58e8bd0f0a90555840a88e\"",
-  "checkedAt": "2026-12-12"
+  "etag": "W/\"1fc23214dc3fd666383335ff7d0c66e20bf89a25f7311537d5856dc6bddd15e1\"",
+  "checkedAt": "2026-12-19"
  },
  "https://github.com/hyqhyq3/dsh-mcp-manager": {
   "stars": 38,
@@ -1668,8 +1668,8 @@
  "https://github.com/Nicholaskin/vision-exp-tile": {
   "stars": 3,
   "createdAt": "2026-09-10",
-  "etag": "W/\"a5f22b675031b6f52d627fe6c86e8b87e6cadf7786f4dc57a0ed706485ca186d\"",
-  "checkedAt": "2026-12-12"
+  "etag": "W/\"5f892d7a6e9dba73f50defa12d354ee2a84a54385f036126506749d9c68bdd8b\"",
+  "checkedAt": "2026-12-19"
  },
  "https://github.com/nonewind/dsh-spend": {
   "stars": 8,
@@ -2324,10 +2324,10 @@
   "checkedAt": "2026-12-14"
  },
  "https://github.com/sandbaseai/deepseek-harness-handbook": {
-  "stars": 250,
+  "stars": 253,
   "createdAt": "2026-08-14",
-  "etag": "W/\"5af36ce1bf7f14012d5ee1cbb181c90cf10a993a896a4c5a73dd2d715e951605\"",
-  "checkedAt": "2026-12-12"
+  "etag": "W/\"d5d227dcfc980e9161c5064e93952c22c982b8e8b1c52782cd07390351801c29\"",
+  "checkedAt": "2026-12-19"
  },
  "https://github.com/sandbaseai/dsh-plugin-store": {
   "stars": 3,
