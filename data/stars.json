@@ -366,14 +366,14 @@
  "https://github.com/bunipai/dsh-balance-guard": {
   "stars": 0,
   "createdAt": "2026-08-21",
-  "etag": "W/\"2c356c8a02d70629abafcc672d6cce04fc28e7c682f5420bdc12d9e9e489a080\"",
-  "checkedAt": "2026-12-18"
+  "etag": "W/\"221c44164d103102ed4989bc72819d3d8b1819349a092718ccca50d0ede13080\"",
+  "checkedAt": "2026-12-25"
  },
  "https://github.com/bunipai/dsh-fare-meter": {
   "stars": 0,
   "createdAt": "2026-08-21",
-  "etag": "W/\"2547aee32a71713b6e35e2f6877465d3df110296f38b5dcfb4582898be58725b\"",
-  "checkedAt": "2026-12-18"
+  "etag": "W/\"1ef355f9680ede03e96d34bce8e2701a77a191bf51462d6c949f970910c5ee00\"",
+  "checkedAt": "2026-12-25"
  },
  "https://github.com/busabase/busabase-dsh-plugin": {
   "stars": 11,
@@ -2738,8 +2738,8 @@
  "https://github.com/whateverboy2333/dsh-flat-teams": {
   "stars": 1,
   "createdAt": "2026-08-21",
-  "etag": "W/\"cfcb1566cc1a9bfd98c00b7fce298cb0e3994b517a03c74e19227dcec8fa01cd\"",
-  "checkedAt": "2026-12-18"
+  "etag": "W/\"e6ff52eaed61624c37d45b861c2232f9c651dec47a07bffa737234cc66af54bb\"",
+  "checkedAt": "2026-12-25"
  },
  "https://github.com/william-jin-cmu/dsh-evolve": {
   "stars": 13,
